@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/AadityaSonesar/LeetCodeSubmissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/AadityaSonesar/LeetCodeSubmissions/tree/master/0189-rotate-array) |
 | [0380-insert-delete-getrandom-o1](https://github.com/AadityaSonesar/LeetCodeSubmissions/tree/master/0380-insert-delete-getrandom-o1) |
+| [1201-ugly-number-iii](https://github.com/AadityaSonesar/LeetCodeSubmissions/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/AadityaSonesar/LeetCodeSubmissions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/AadityaSonesar/LeetCodeSubmissions/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/AadityaSonesar/LeetCodeSubmissions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -154,9 +155,34 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/AadityaSonesar/LeetCodeSubmissions/tree/master/1201-ugly-number-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AadityaSonesar/LeetCodeSubmissions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Trie
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/AadityaSonesar/LeetCodeSubmissions/tree/master/0014-longest-common-prefix) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AadityaSonesar/LeetCodeSubmissions/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AadityaSonesar/LeetCodeSubmissions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AadityaSonesar/LeetCodeSubmissions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AadityaSonesar/LeetCodeSubmissions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AadityaSonesar/LeetCodeSubmissions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AadityaSonesar/LeetCodeSubmissions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
